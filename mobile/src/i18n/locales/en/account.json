@@ -44,6 +44,7 @@
   "onboarding.progress": "Step {{step}} of {{total}}",
   "onboarding.nameTitle": "Set up your profile",
   "onboarding.nameSubtitle": "Hosts and guests see your name and photo. You can change them later.",
+  "onboarding.notNow": "Not now",
   "onboarding.nameLabel": "Your name",
   "onboarding.nameRequired": "Tell us your name.",
   "onboarding.dietaryTitle": "Dietary preferences",

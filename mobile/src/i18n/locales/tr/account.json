@@ -44,6 +44,7 @@
   "onboarding.progress": "Adım {{step}} / {{total}}",
   "onboarding.nameTitle": "Profilini hazırla",
   "onboarding.nameSubtitle": "Ev sahipleri ve misafirler adını ve fotoğrafını görür. Sonra değiştirebilirsin.",
+  "onboarding.notNow": "Şimdi değil",
   "onboarding.nameLabel": "Adın",
   "onboarding.nameRequired": "Bize adını söyle.",
   "onboarding.dietaryTitle": "Beslenme tercihleri",

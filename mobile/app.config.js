@@ -45,7 +45,7 @@ module.exports = {
     backgroundColor: CREAM,
     ios: {
       bundleIdentifier: 'com.andresinp.eatery',
-      buildNumber: '8',
+      buildNumber: '9',
       supportsTablet: false,
       appleTeamId: 'SKGWY35456',
       usesAppleSignIn: true,
@@ -58,7 +58,7 @@ module.exports = {
       package: 'com.andresinp.eatery',
       // Firebase project eatery-90cd7: FCM for Android push (not secret, ships in the app)
       googleServicesFile: './google-services.json',
-      versionCode: 9,
+      versionCode: 10,
       adaptiveIcon: {
         backgroundColor: BRAND,
         foregroundImage: './assets/images/android-icon-foreground.png',

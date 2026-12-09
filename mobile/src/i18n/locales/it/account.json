@@ -44,6 +44,7 @@
   "onboarding.progress": "Passo {{step}} di {{total}}",
   "onboarding.nameTitle": "Crea il tuo profilo",
   "onboarding.nameSubtitle": "Host e ospiti vedono il tuo nome e la tua foto. Puoi cambiarli dopo.",
+  "onboarding.notNow": "Non ora",
   "onboarding.nameLabel": "Il tuo nome",
   "onboarding.nameRequired": "Dicci il tuo nome.",
   "onboarding.dietaryTitle": "Preferenze alimentari",

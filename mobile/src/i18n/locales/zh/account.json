@@ -42,6 +42,7 @@
   "onboarding.progress": "第 {{step}} 步，共 {{total}} 步",
   "onboarding.nameTitle": "设置你的个人资料",
   "onboarding.nameSubtitle": "主人和客人会看到你的名字和照片，之后可以修改。",
+  "onboarding.notNow": "暂不",
   "onboarding.nameLabel": "你的名字",
   "onboarding.nameRequired": "请告诉我们你的名字。",
   "onboarding.dietaryTitle": "饮食偏好",

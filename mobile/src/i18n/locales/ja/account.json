@@ -42,6 +42,7 @@
   "onboarding.progress": "ステップ {{step}} / {{total}}",
   "onboarding.nameTitle": "プロフィールを設定",
   "onboarding.nameSubtitle": "ホストやゲストにはお名前と写真が表示されます。あとから変更できます。",
+  "onboarding.notNow": "今はしない",
   "onboarding.nameLabel": "お名前",
   "onboarding.nameRequired": "お名前を入力してください。",
   "onboarding.dietaryTitle": "食事の好み",

@@ -44,6 +44,7 @@
   "onboarding.progress": "Шаг {{step}} из {{total}}",
   "onboarding.nameTitle": "Настрой профиль",
   "onboarding.nameSubtitle": "Хозяева и гости видят твоё имя и фото. Потом можно поменять.",
+  "onboarding.notNow": "Не сейчас",
   "onboarding.nameLabel": "Твоё имя",
   "onboarding.nameRequired": "Скажи, как тебя зовут.",
   "onboarding.dietaryTitle": "Пищевые предпочтения",

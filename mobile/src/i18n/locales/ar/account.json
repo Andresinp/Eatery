@@ -42,6 +42,7 @@
   "onboarding.progress": "الخطوة {{step}} من {{total}}",
   "onboarding.nameTitle": "أعدّ ملفك الشخصي",
   "onboarding.nameSubtitle": "يرى المضيفون والضيوف اسمك وصورتك. يمكنك تغييرهما لاحقًا.",
+  "onboarding.notNow": "ليس الآن",
   "onboarding.nameLabel": "اسمك",
   "onboarding.nameRequired": "أخبرنا باسمك.",
   "onboarding.dietaryTitle": "تفضيلاتك الغذائية",

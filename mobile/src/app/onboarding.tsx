@@ -11,7 +11,7 @@ import { Body, Button, Field, Gap, Loading, Muted, Screen, Small, Title, errorMe
 import { i18n } from '@/i18n';
 import { api, type MyProfile } from '@/lib/api';
 import { logError } from '@/lib/log';
-import { registerForPush } from '@/lib/push';
+import { registerForPush, unregisterPush } from '@/lib/push';
 import { useSession } from '@/lib/session';
 import { ALLERGENS, DIETARY } from '@/lib/vocab';
 import { colors, radius, space } from '@/theme';
@@ -30,14 +30,14 @@ type Props = { userId: string; profile: MyProfile | null };
 
 function OnboardingFlow({ userId, profile }: Props) {
   const { t } = useTranslation();
-  const { refreshProfile } = useSession();
+  const { refreshProfile, signOut } = useSession();
   const [stepIndex, setStepIndex] = useState(0);
   const [name, setName] = useState(profile?.full_name ?? '');
   const [avatarUrl, setAvatarUrl] = useState<string | null>(profile?.avatar_url ?? null);
   const [dietary, setDietary] = useState<string[]>(profile?.dietary_prefs ?? []);
   const [allergens, setAllergens] = useState<string[]>(profile?.allergen_exclusions ?? []);
   const [nameError, setNameError] = useState<string | null>(null);
-  const [busy, setBusy] = useState<'push' | 'finish' | null>(null);
+  const [busy, setBusy] = useState<'push' | 'finish' | 'leave' | null>(null);
 
   const step: Step = STEPS[stepIndex] ?? 'name';
   const isLast = stepIndex === STEPS.length - 1;
@@ -76,6 +76,22 @@ function OnboardingFlow({ userId, profile }: Props) {
 
   const handleBack = () => setStepIndex((i) => Math.max(0, i - 1));
 
+  // A way out for someone who signed in (e.g. with Apple) and does not want to set up an account
+  // now: sign out and browse as a guest. Nothing is saved; the account stays un-onboarded.
+  const handleNotNow = async () => {
+    setBusy('leave');
+    try {
+      await unregisterPush();
+      await signOut();
+      router.replace('/(tabs)/explore');
+    } catch (error) {
+      logError('onboarding not now', error);
+      Alert.alert(t('errors.title'), errorMessage(error));
+    } finally {
+      setBusy(null);
+    }
+  };
+
   const handleTurnOnPush = async () => {
     setBusy('push');
     try {
@@ -95,7 +111,18 @@ function OnboardingFlow({ userId, profile }: Props) {
       </>
     ) : (
       <View style={styles.footerRow}>
-        {stepIndex > 0 ? <Button title={t('common.back')} variant="ghost" onPress={handleBack} style={styles.footerSide} /> : null}
+        {stepIndex > 0 ? (
+          <Button title={t('common.back')} variant="ghost" onPress={handleBack} style={styles.footerSide} />
+        ) : (
+          <Button
+            title={t('onboarding.notNow')}
+            variant="ghost"
+            isLoading={busy === 'leave'}
+            isDisabled={busy !== null}
+            onPress={() => void handleNotNow()}
+            style={styles.footerSide}
+          />
+        )}
         {step !== 'name' ? <Button title={t('common.skip')} variant="outline" onPress={() => setStepIndex((i) => i + 1)} style={styles.footerSide} /> : null}
         <Button title={t('common.next')} onPress={handleNext} style={styles.footerMain} />
       </View>

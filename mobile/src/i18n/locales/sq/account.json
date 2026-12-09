@@ -44,6 +44,7 @@
   "onboarding.progress": "Hapi {{step}} nga {{total}}",
   "onboarding.nameTitle": "Vendos profilin tënd",
   "onboarding.nameSubtitle": "Mikpritësit dhe mysafirët e shohin emrin dhe foton tënde. Mund t'i ndryshosh më vonë.",
+  "onboarding.notNow": "Jo tani",
   "onboarding.nameLabel": "Emri yt",
   "onboarding.nameRequired": "Na trego emrin tënd.",
   "onboarding.dietaryTitle": "Preferencat e ushqimit",
