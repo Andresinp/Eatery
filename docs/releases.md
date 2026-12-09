@@ -41,7 +41,10 @@ uploading. TestFlight first; App Store submission is a separate step.
    flip them only when the first live-key build is released.
 2. Stripe publishable key in the root `.env`; Apple Pay merchant id `merchant.com.andresinp.eatery`
    registered and its certificate uploaded to Stripe; merchant country set in the app.
-3. Sign in with Apple enabled for the bundle id and in Supabase Auth; Google OAuth clients.
+3. Sign in with Apple enabled for the bundle id and in Supabase Auth (Providers → Apple, Client IDs
+   `com.andresinp.eatery`; only the org owner apieschacong@unal.edu.co can edit it). It was found off on
+   2026-12-09 after App Review rejected 1.0.0 (7) for it; check `GET <url>/auth/v1/settings` lists
+   `apple` before every submission. Google OAuth clients.
 4. EAS project id for push (`EXPO_PUBLIC_EAS_PROJECT_ID`, Expo project `@andresinp/eatery`,
    created 2026-11-25), APNs key generated and assigned through `eas credentials -p ios` (kept on Expo;
    `mobile/eas.json` exists only so that command runs — builds stay local).
