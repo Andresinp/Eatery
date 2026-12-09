@@ -71,3 +71,4 @@ uploading. TestFlight first; App Store submission is a separate step.
 | 2026-11-25 | Play internal testing (list "Eatery") | 1.0.0 (8) | first Android release to testers, same features as iOS build 8; Android push still needs Firebase (FCM). Join: https://play.google.com/apps/internaltest/4700439458674839662 |
 | 2026-11-26 | Play internal testing (list "Eatery") | 1.0.0 (9) | Android push notifications (Firebase eatery-90cd7, FCM V1 key on Expo); Android only, iOS stays at 8 |
 | 2026-12-09 | TestFlight (internal group "Team") | 1.0.0 (9) | "Not now" on the first onboarding step (signs out, back to the map as a guest); fixes the dead end after Sign in with Apple. Android equivalent will be versionCode 10 |
+| 2026-12-09 | App Store review (resubmission) | 1.0.0 (9) | after the 2.1 rejection (Sign in with Apple failed: Apple provider was off in Supabase, now on). Replied in App Review and resubmitted; state Waiting for Review |
